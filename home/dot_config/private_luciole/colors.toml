@@ -1,0 +1,111 @@
+# Palette dérivée de ~/.cache/noctalia/betterbird/noctalia.css
+# (tertiary/error : absents du thème Betterbird, complétés dans la même gamme)
+
+# Automatic
+[colors]
+primary = "#33b1ff"
+on_primary = "#161616"
+primary_container = "#1e445b"
+on_primary_container = "#3eb4ff"
+
+secondary = "#46c268"
+on_secondary = "#161616"
+secondary_container = "#23482d"
+on_secondary_container = "#46c268"
+
+tertiary = "#be95ff"
+on_tertiary = "#161616"
+tertiary_container = "#392d4c"
+on_tertiary_container = "#c8a5ff"
+
+error = "#ee5396"
+on_error = "#161616"
+error_container = "#47192d"
+on_error_container = "#ff7eb6"
+
+surface = "#000000"
+surface_container_low = "#0e0e0e"
+surface_container = "#171717"
+surface_container_high = "#212121"
+surface_container_highest = "#2a2a2a"
+on_surface = "#f2f4f8"
+on_surface_variant = "#dde1e6"
+
+outline_variant = "#525252"
+hover = "#23482d"
+on_hover = "#46c268"
+shadow = "#000000"
+scrim = "#000000"
+
+# Dark
+[dark]
+primary = "#33b1ff"
+on_primary = "#161616"
+primary_container = "#1e445b"
+on_primary_container = "#3eb4ff"
+
+secondary = "#46c268"
+on_secondary = "#161616"
+secondary_container = "#23482d"
+on_secondary_container = "#46c268"
+
+tertiary = "#be95ff"
+on_tertiary = "#161616"
+tertiary_container = "#392d4c"
+on_tertiary_container = "#c8a5ff"
+
+error = "#ee5396"
+on_error = "#161616"
+error_container = "#47192d"
+on_error_container = "#ff7eb6"
+
+surface = "#000000"
+surface_container_low = "#0e0e0e"
+surface_container = "#171717"
+surface_container_high = "#212121"
+surface_container_highest = "#2a2a2a"
+on_surface = "#f2f4f8"
+on_surface_variant = "#dde1e6"
+
+outline_variant = "#525252"
+hover = "#23482d"
+on_hover = "#46c268"
+shadow = "#000000"
+scrim = "#000000"
+
+# Light
+[light]
+primary = "#373f97"
+on_primary = "#ffffff"
+primary_container = "#5058b1"
+on_primary_container = "#d8d9ff"
+
+secondary = "#595c80"
+on_secondary = "#ffffff"
+secondary_container = "#d2d4fe"
+on_secondary_container = "#585a7f"
+
+tertiary = "#732b70"
+on_tertiary = "#ffffff"
+tertiary_container = "#8f448a"
+on_tertiary_container = "#ffcdf5"
+
+error = "#ba1a1a"
+on_error = "#ffffff"
+error_container = "#ffdad6"
+on_error_container = "#93000a"
+
+surface = "#fbf8ff"
+surface_container_low = "#f5f2fb"
+surface_container = "#efecf5"
+surface_container_high = "#eae7ef"
+surface_container_highest = "#e4e1e9"
+on_surface = "#1b1b21"
+on_surface_variant = "#464652"
+
+outline_variant = "#c6c5d3"
+hover = "#732b70"
+on_hover = "#ffffff"
+shadow = "#000000"
+scrim = "#000000"
+
