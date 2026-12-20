@@ -1,0 +1,194 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# key bindings
+# ─────────────────────────────────────────────────────────────────────────────
+# key name refer to `xev` or `wev` command output,
+# mod keys name: super,ctrl,alt,shift,none
+# syntax: [bind.<keymode>]  "MOD+key" = "function,args"
+#
+# ── Modifier philosophy ──────────────────────────────────────────────────────
+#  SUPER          → window/tag/monitor focus navigation
+#  SUPER+SHIFT    → move/send (swap window, send to tag/monitor)
+#  SUPER+CTRL     → WM system (reload, quit, layout)
+#  ALT            → spawn (terminal, launcher)
+#  CTRL+SHIFT     → move floating window
+#  CTRL+ALT       → resize floating window
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ─────────────────────────────────────────────────────────────────────────────
+# wm system (keymode "common" : actif dans tous les modes)
+# ─────────────────────────────────────────────────────────────────────────────
+[bind.common]
+"SUPER+r" = "reload_config"
+# alternative: "spawn,noctalia msg panel-toggle kenn/keybind-cheatsheet:cheatsheet"
+"SUPER+H" = "spawn,noctalia msg panel-toggle blackbartblues/keymap:panel view-list"
+"SUPER+q" = "spawn,noctalia msg panel-toggle session"
+"SUPER+l" = "switch_layout"
+"SUPER+SHIFT+r" = "spawn,noctalia msg config-reload"
+# "SUPER+CTRL+SHIFT+l" = "switch_keyboard_layout"
+
+[bind.default]
+# ─────────────────────────────────────────────────────────────────────────────
+# spawn
+# ─────────────────────────────────────────────────────────────────────────────
+"ALT+Return" = "spawn,kitty"
+"ALT+space" = "spawn,sh -c $HOME/.config/rofi/launchers/type-3/launcher.sh"
+"ALT+e" = "spawn,thunar"
+"ALT+q" = "killclient,"
+"ALT+v" = "spawn,noctalia msg panel-toggle clipboard"
+
+"SUPER+g" = "setkeymode,gaps"
+"SUPER+p" = "setkeymode,printscreen"
+"SUPER+s" = "setkeymode,scratchpad"
+"SUPER+w" = "setkeymode,window"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# window focus
+# ─────────────────────────────────────────────────────────────────────────────
+"SUPER+Tab" = "overcircle,current_next"
+"ALT+Left" = "focusdir,left"
+"ALT+Right" = "focusdir,right"
+"ALT+Up" = "focusdir,up"
+"ALT+Down" = "focusdir,down"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# window swap
+# ─────────────────────────────────────────────────────────────────────────────
+"SUPER+SHIFT+Left" = "exchange_client,left"
+"SUPER+SHIFT+Right" = "exchange_client,right"
+"SUPER+SHIFT+Up" = "exchange_client,up"
+"SUPER+SHIFT+Down" = "exchange_client,down"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# window state
+# ─────────────────────────────────────────────────────────────────────────────
+"SUPER+f" = "togglefloating,"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# overview
+# ─────────────────────────────────────────────────────────────────────────────
+"ALT+Tab" = "togglejump"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# scroller layout
+# ─────────────────────────────────────────────────────────────────────────────
+"SUPER+e" = "set_proportion,1.0"
+"SUPER+x" = "switch_proportion_preset"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# tag navigation
+# ─────────────────────────────────────────────────────────────────────────────
+"ALT+Prior" = "viewtoleft,0"
+"ALT+Next" = "viewtoright,0"
+"ALT+SHIFT+Prior" = "tagtoleft,0"
+"ALT+SHIFT+Next" = "tagtoright,0"
+
+"ALT+1" = "view,1,0"
+"ALT+2" = "view,2,0"
+"ALT+3" = "view,3,0"
+"ALT+4" = "view,4,0"
+"ALT+5" = "view,5,0"
+"ALT+6" = "view,6,0"
+"ALT+7" = "view,7,0"
+"ALT+8" = "view,8,0"
+"ALT+9" = "view,9,0"
+
+"SUPER+1" = "tag,1,0"
+"SUPER+2" = "tag,2,0"
+"SUPER+3" = "tag,3,0"
+"SUPER+4" = "tag,4,0"
+"SUPER+5" = "tag,5,0"
+"SUPER+6" = "tag,6,0"
+"SUPER+7" = "tag,7,0"
+"SUPER+8" = "tag,8,0"
+"SUPER+9" = "tag,9,0"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# monitor
+# ─────────────────────────────────────────────────────────────────────────────
+"ALT+Home" = "focusmon,left"
+"ALT+End" = "focusmon,right"
+"ALT+SHIFT+Home" = "tagmon,left"
+"ALT+SHIFT+End" = "tagmon,right"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# multimedia
+# ─────────────────────────────────────────────────────────────────────────────
+# volume
+"XF86AudioRaiseVolume" = "spawn,noctalia msg volume-up"
+"XF86AudioLowerVolume" = "spawn,noctalia msg volume-down"
+"XF86AudioMute" = "spawn,noctalia msg volume-mute"
+"SHIFT+XF86AudioRaiseVolume" = "spawn,noctalia msg mic-volume-up"
+"SHIFT+XF86AudioLowerVolume" = "spawn,noctalia msg mic-volume-down"
+"SHIFT+XF86AudioMute" = "spawn,noctalia msg mic-mute"
+
+# playback
+"XF86AudioNext" = "spawn,noctalia msg media next"
+"XF86AudioPrev" = "spawn,noctalia msg media previous"
+"XF86AudioPlay" = "spawn,noctalia msg media toggle"
+"SHIFT+XF86AudioNext" = "spawn,noctalia msg media next-player"
+"SHIFT+XF86AudioPrev" = "spawn,noctalia msg media previous-player"
+"SHIFT+XF86AudioPlay" = "spawn,noctalia msg media stop"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# keymodes
+# ─────────────────────────────────────────────────────────────────────────────
+
+# gaps
+[bind.gaps]
+"Up" = "incgaps,1"
+"Down" = "incgaps,-1"
+"t" = "togglegaps"
+"SUPER+g" = "setkeymode,default"
+"Escape" = "setkeymode,default"
+
+# printscreen
+[bind.printscreen]
+"r" = 'spawn,noctalia msg screenshot-region --confirm-region --no-annotate --copy-to-clipboard --save-to-file --directory "~/Screenshots/" --filename-pattern "$(date +%YMDHMS)" --format png --quality 100'
+"f" = 'spawn,noctalia msg screenshot-fullscreen pick --no-annotate --copy-to-clipboard --save-to-file --directory "~/Screenshots/" --filename-pattern "$(date +%YMDHMS)" --format png --quality 100'
+"w" = 'spawn,noctalia msg screenshot-window --no-annotate --copy-to-clipboard --save-to-file --directory "~/Screenshots/" --filename-pattern "$(date +%YMDHMS)" --format png --quality 100'
+"a" = 'spawn,noctalia msg screenshot-annotate --copy-to-clipboard --save-to-file --directory "~/Screenshots/" --filename-pattern "$(date +%YMDHMS)" --format png --quality 100'
+# "r" = "spawn,$HOME/.config/mango/scripts/screenshot.sh region"
+# "f" = "spawn,$HOME/.config/mango/scripts/screenshot.sh fullscreen"
+# "w" = "spawn,$HOME/.config/mango/scripts/screenshot.sh window"
+# "a" = "spawn,$HOME/.config/mango/scripts/screenshot.sh annotate"
+"SUPER+p" = "setkeymode,default"
+"Escape" = "setkeymode,default"
+
+# scratchpad
+[bind.scratchpad]
+"j" = "toggle_named_scratchpad,none,Joplin,joplin-desktop"
+"s" = "toggle_scratchpad"
+"SUPER+s" = "setkeymode,default"
+"Escape" = "setkeymode,default"
+
+# window
+[bind.window]
+"f" = "togglefullscreen,"
+"m" = "togglemaximizescreen,"
+
+"Up" = "movewin,+0,-50"
+"Down" = "movewin,+0,+50"
+"Left" = "movewin,-50,+0"
+"Right" = "movewin,+50,+0"
+
+"SUPER+Up" = "resizewin,+0,-50"
+"SUPER+Down" = "resizewin,+0,+50"
+"SUPER+Left" = "resizewin,-50,+0"
+"SUPER+Right" = "resizewin,+50,+0"
+"SUPER+w" = "setkeymode,default"
+"Escape" = "setkeymode,default"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# mouse
+# ─────────────────────────────────────────────────────────────────────────────
+[mousebind.default]
+"SUPER+btn_left" = "moveresize,curmove"
+"btn_middle" = "togglemaximizescreen,0"
+"SUPER+btn_right" = "moveresize,curresize"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# axis
+# ─────────────────────────────────────────────────────────────────────────────
+[axisbind.default]
+"SUPER+UP" = "viewtoleft_have_client"
+"SUPER+DOWN" = "viewtoright_have_client"

@@ -1,0 +1,168 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# tag rules
+# ─────────────────────────────────────────────────────────────────────────────
+# available layouts: tile, scroller, monocle, grid, deck, center_tile,
+# vertical_tile, right_tile, vertical_scroller, vertical_grid, vertical_deck,
+# dwindle, fair, vertical_fair
+
+[[rule.tag_rule]]
+id = 1
+monitor_name = "DP-1"
+layout_name = "monocle"
+
+[[rule.tag_rule]]
+id = 1
+monitor_name = "DP-4"
+layout_name = "fair"
+
+[[rule.tag_rule]]
+id = 2
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 3
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 4
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 5
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 6
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 7
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 8
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 9
+layout_name = "scroller"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# layer rules
+# ─────────────────────────────────────────────────────────────────────────────
+[[rule.layer_rule]]
+animation_type_open = "zoom"
+layer_name = "rofi"
+
+[[rule.layer_rule]]
+animation_type_close = "fade"
+layer_name = "rofi"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# window rules
+# ─────────────────────────────────────────────────────────────────────────────
+# all apps are opened as floating clients
+[[rule.window_rule]]
+is_floating = 1
+app_id = "(.+)"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "auto-multiple-choice"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "calibre-gui"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "com.cisco.secureclient.gui"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "com.nextcloud.desktopclient.nextcloud"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "onboard"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "thunar"
+
+# brave
+[[rule.window_rule]]
+tags = 1
+monitor = "DP-1"
+is_floating = 0
+app_id = "brave-browser"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "brave-browser"
+title = "PayPal Checkout – Brave"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "brave-browser"
+title = "Payer avec PayPal – Brave"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "brave-browser"
+title = 'Connectez-vous à votre compte PayPal\s-\s[A-Za-z0-9]+'
+
+# betterbird
+[[rule.window_rule]]
+tags = 1
+monitor = "DP-4"
+is_floating = 0
+app_id = "eu.betterbird.Betterbird"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "eu.betterbird.Betterbird"
+title = "À propos de Betterbird"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "eu.betterbird.Betterbird"
+title = "Vérification de l’orthographe"
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "eu.betterbird.Betterbird"
+title = 'Envoi du message\s-\s.+'
+
+[[rule.window_rule]]
+is_floating = 1
+app_id = "eu.betterbird.Betterbird"
+title = "Enregistrer le message"
+
+# games
+[[rule.window_rule]]
+is_fullscreen = 1
+app_id = "steam"
+
+[[rule.window_rule]]
+is_fullscreen = 1
+app_id = "steam"
+title = "Se connecter à Steam"
+
+[[rule.window_rule]]
+is_fullscreen = 1
+title = "Street Fighter 6"
+
+[[rule.window_rule]]
+is_floating = 1
+is_fullscreen = 0
+is_overlay = 1
+app_id = "steam"                 # « isappid » dans l'ancienne config (faute de frappe)
+title = "Fenêtre de dialogue Steam"
+
+# scratchpad
+[[rule.window_rule]]
+is_named_scratchpad = 1
+width = 1000
+height = 700
+title = "Joplin"

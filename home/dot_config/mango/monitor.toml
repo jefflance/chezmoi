@@ -1,0 +1,15 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# monitor rules
+# ─────────────────────────────────────────────────────────────────────────────
+
+[[rule.monitor_rule]]
+name = "^DP-"
+hdr = 0
+
+[[rule.monitor_rule]]
+name = "^DP-1$"
+icc = "/usr/share/color/icc/colord/VG27WQ #1_2026-09-12_19-29_2.2_F-S_XYZLUT+MTX.icc"
+
+[[rule.monitor_rule]]
+name = "^DP-4$"
+icc = "/usr/share/color/icc/colord/U2515H #2 2024-04-20 16-02 120cdm² D6500 2.2 M-S XYZLUT+MTX.icc"

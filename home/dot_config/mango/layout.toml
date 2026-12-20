@@ -1,0 +1,49 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# layout configuration
+# ─────────────────────────────────────────────────────────────────────────────
+[global]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# dwindle layout
+# ─────────────────────────────────────────────────────────────────────────────
+dwindle_split_ratio = 0.5
+dwindle_smart_split = 0
+dwindle_horizontal_split = 0     # anciennement dwindle_hsplit
+dwindle_vertical_split = 0       # anciennement dwindle_vsplit
+dwindle_preserve_split = 0
+dwindle_smart_resize = 0
+dwindle_drop_simple_split = 1
+
+# ─────────────────────────────────────────────────────────────────────────────
+# master-stack layout
+# ─────────────────────────────────────────────────────────────────────────────
+new_is_master = 1
+default_master_factor = 0.55     # anciennement default_mfact
+default_master_count = 1         # anciennement default_nmaster
+smart_gaps = 1                   # anciennement smartgaps
+
+# ─────────────────────────────────────────────────────────────────────────────
+# scroller layout
+# ─────────────────────────────────────────────────────────────────────────────
+scroller_structs = 20
+scroller_default_proportion = 0.8
+scroller_focus_center = 0
+scroller_prefer_center = 0
+edge_scroller_pointer_focus = 1
+scroller_default_proportion_single = 1.0
+scroller_proportion_preset = [0.5, 0.8, 1.0]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# overview
+# ─────────────────────────────────────────────────────────────────────────────
+enable_hotarea = 1
+hotarea_corner = 0
+hotarea_size = 10
+# ov_tab_mode=0 : option supprimée dans mango 0.18 (plus prise en charge)
+overview_gap_inner = 5           # anciennement overviewgappi
+overview_gap_outer = 30          # anciennement overviewgappo
+
+# ─────────────────────────────────────────────────────────────────────────────
+# active layouts
+# ─────────────────────────────────────────────────────────────────────────────
+circle_layout = ["scroller", "dwindle", "tile"]
