@@ -139,6 +139,11 @@ is_floating = 1
 app_id = "eu.betterbird.Betterbird"
 title = "Enregistrer le message"
 
+[[rule.window_rule]]
+is_floating = 1
+app_id = "eu.betterbird.Betterbird"
+title = '.+\srappel'
+
 # games
 [[rule.window_rule]]
 is_fullscreen = 1
