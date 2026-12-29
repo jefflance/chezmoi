@@ -158,7 +158,7 @@ is_fullscreen = 1
 app_id = "steam"
 
 [[rule.window_rule]]
-is_fullscreen = 1
+is_fullscreen = 0
 app_id = "steam"
 title = "Se connecter à Steam"
 
