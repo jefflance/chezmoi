@@ -75,6 +75,12 @@
 "SUPER+x" = "switch_proportion_preset"
 
 # ─────────────────────────────────────────────────────────────────────────────
+# dwindle layout (dwindle_manual_split = 1)
+# ─────────────────────────────────────────────────────────────────────────────
+"SUPER+v" = "dwindle_toggle_split_direction"        # direction de la PROCHAINE fenêtre (droite ↔ dessous)
+"SUPER+SHIFT+v" = "dwindle_toggle_current_split"   # réoriente la division EXISTANTE de la fenêtre active
+
+# ─────────────────────────────────────────────────────────────────────────────
 # tag navigation
 # ─────────────────────────────────────────────────────────────────────────────
 "ALT+Prior" = "viewtoleft,0"
