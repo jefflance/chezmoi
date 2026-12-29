@@ -38,7 +38,6 @@
 
 "SUPER+g" = "setkeymode,gaps"
 "SUPER+p" = "setkeymode,printscreen"
-"SUPER+s" = "toggle_special_tag,"
 "SUPER+w" = "setkeymode,window"
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -107,6 +106,9 @@
 "SUPER+7" = "tag,7,0"
 "SUPER+8" = "tag,8,0"
 "SUPER+9" = "tag,9,0"
+
+"SUPER+s" = "toggle_special_tag"
+"SUPER+SHIFT+s" = "tag_special_tag"
 
 # ─────────────────────────────────────────────────────────────────────────────
 # monitor
