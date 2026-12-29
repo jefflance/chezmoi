@@ -175,7 +175,8 @@ title = "Fenêtre de dialogue Steam"
 
 # scratchpad
 [[rule.window_rule]]
-is_named_scratchpad = 1
+tags = 0
 width = 1000
 height = 700
 title = "Joplin"
+app_id = "appimagekit-joplin"
