@@ -11,8 +11,8 @@ dwindle_smart_split = 0
 dwindle_horizontal_split = 0     # anciennement dwindle_hsplit
 dwindle_vertical_split = 0       # anciennement dwindle_vsplit
 dwindle_preserve_split = 0
-dwindle_smart_resize = 0
 dwindle_drop_simple_split = 1
+dwindle_manual_split = 1         # 1 = division manuelle (style i3)
 
 # ─────────────────────────────────────────────────────────────────────────────
 # master-stack layout

@@ -66,6 +66,14 @@ layer_name = "rofi"
 is_floating = 1
 app_id = "(.+)"
 
+# exception : kitty s'ouvre en mosaïque (pour le dwindle manuel)
+# doit rester APRÈS la règle "(.+)" : la dernière règle correspondante l'emporte
+[[rule.window_rule]]
+is_floating = 0
+app_id = "kitty"
+width = 0.95                     # taille quand kitty passe en flottant, centré par défaut
+height = 0.94                    # 0.95 dépasse la zone utile (barre exclue) → mango réduirait à 90 %
+
 [[rule.window_rule]]
 is_floating = 1
 app_id = "auto-multiple-choice"
